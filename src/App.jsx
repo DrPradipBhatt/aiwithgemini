@@ -3,9 +3,7 @@ import { MemoryRouter as Router, Routes, Route } from "react-router-dom";
 import HomePage from "./pages/HomePage";
 
 import AboutPage from "./pages/AboutPage";
-import LoginPage from "./pages/LoginPage";
-import UsersPage from "./pages/UsersPage";
-import LoginInfoPage from "./pages/LoginInfoPage";
+
 import YoungPage from "./pages/YoungPage";
 import DressingPage from "./pages/DressingPage";
 import CaloriePage from "./pages/CaloriePage";
@@ -24,8 +22,6 @@ function App() {
               <Route path="/" element={<HomePage />} />
               <Route path="/home" element={<HomePage />} />
               <Route path="/about" element={<AboutPage />} />
-              <Route path="/users" element={<UsersPage />} />
-              <Route path="/logininfo" element={<LoginInfoPage />} />
               <Route path="/young" element={<YoungPage />} />
               <Route path="/dressing" element={<DressingPage />} />
               <Route path="/calcount" element={<CaloriePage />} />

@@ -359,7 +359,7 @@ const doSavePhoto = () => {
                 onClick={doSavePhoto}
                 type="button"
               >
-                Save Photo
+                Accept Photo
               </button>
             </div>
           )}

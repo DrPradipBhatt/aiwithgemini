@@ -358,7 +358,7 @@ Use a caring, reassuring, and empathetic tone.
                 onClick={doSavePhoto}
                 type="button"
               >
-                Save Photo
+                Accept Photo
               </button>
             </div>
           )}
